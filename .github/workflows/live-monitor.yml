@@ -1,0 +1,51 @@
+name: Live Market Monitor
+
+on:
+  schedule:
+    # Run every 2 hours during game times (12pm, 2pm, 4pm, 6pm, 8pm, 10pm ET)
+    - cron: '0 16,18,20,22,0,2 * * *'
+  workflow_dispatch:
+    inputs:
+      reason:
+        description: 'Manual trigger reason'
+        required: false
+        default: 'Manual market check'
+
+jobs:
+  live-monitor:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    
+    steps:
+    - name: Checkout repository
+      uses: actions/checkout@v3
+      
+    - name: Set up Python
+      uses: actions/setup-python@v4
+      with:
+        python-version: '3.11'
+        
+    - name: Install dependencies
+      run: |
+        python -m pip install --upgrade pip
+        pip install pandas numpy scikit-learn requests joblib
+        
+    - name: Monitor live lines
+      working-directory: ./
+      run: |
+        python live_line_monitor.py
+        
+    - name: Update status page
+      working-directory: ./
+      run: |
+        python update_live_status.py
+        cp output/live-status.html live.html
+        
+    - name: Commit live updates
+      run: |
+        git config --local user.email "action@github.com"
+        git config --local user.name "GitHub Action"
+        git add output/live-status.html output/line-movements.json live.html tracking/live-alerts.csv
+        git diff --quiet && git diff --staged --quiet || git commit -m "Live market update - $(date +%Y-%m-%d-%H:%M)"
+        git push origin main
