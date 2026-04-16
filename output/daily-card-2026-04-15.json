@@ -1,0 +1,41 @@
+[
+  {
+    "date": "2026-04-15",
+    "sport": "NHL",
+    "event": "New York Rangers at Tampa Bay Lightning",
+    "bet_type": "Tampa Bay Lightning -1.5",
+    "odds": "+154",
+    "implied_probability": "39.37%",
+    "true_probability": "49.03%",
+    "ev": "24.53%",
+    "edge_score": "100",
+    "stake": "$35.04",
+    "max_odds": "+104"
+  },
+  {
+    "date": "2026-04-15",
+    "sport": "MLB",
+    "event": "San Francisco Giants at Cincinnati Reds",
+    "bet_type": "Under 9.0",
+    "odds": "-110",
+    "implied_probability": "52.38%",
+    "true_probability": "61.59%",
+    "ev": "17.58%",
+    "edge_score": "72",
+    "stake": "$11.71",
+    "max_odds": "-160"
+  },
+  {
+    "date": "2026-04-15",
+    "sport": "MLB",
+    "event": "Washington Nationals at Pittsburgh Pirates",
+    "bet_type": "Over 9.5",
+    "odds": "+100",
+    "implied_probability": "50.00%",
+    "true_probability": "58.41%",
+    "ev": "16.82%",
+    "edge_score": "74",
+    "stake": "$10.19",
+    "max_odds": "-140"
+  }
+]

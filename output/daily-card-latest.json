@@ -1,0 +1,67 @@
+[
+  {
+    "date": "2026-04-16",
+    "sport": "NHL",
+    "event": "Seattle Kraken at Colorado Avalanche",
+    "bet_type": "Colorado Avalanche -1.5",
+    "odds": "+130",
+    "implied_probability": "43.48%",
+    "true_probability": "55.48%",
+    "ev": "27.61%",
+    "edge_score": "100",
+    "stake": "$26.25",
+    "max_odds": "-102"
+  },
+  {
+    "date": "2026-04-16",
+    "sport": "NHL",
+    "event": "St. Louis Blues at Utah Mammoth",
+    "bet_type": "Utah Mammoth moneyline",
+    "odds": "+110",
+    "implied_probability": "47.62%",
+    "true_probability": "53.79%",
+    "ev": "12.96%",
+    "edge_score": "100",
+    "stake": "$16.03",
+    "max_odds": "-106"
+  },
+  {
+    "date": "2026-04-16",
+    "sport": "NHL",
+    "event": "Los Angeles Kings at Calgary Flames",
+    "bet_type": "Under 6.5",
+    "odds": "-125",
+    "implied_probability": "55.56%",
+    "true_probability": "62.86%",
+    "ev": "13.14%",
+    "edge_score": "100",
+    "stake": "$11.48",
+    "max_odds": "-138"
+  },
+  {
+    "date": "2026-04-16",
+    "sport": "NHL",
+    "event": "Vancouver Canucks at Edmonton Oilers",
+    "bet_type": "Edmonton Oilers -1.5",
+    "odds": "-125",
+    "implied_probability": "55.56%",
+    "true_probability": "59.79%",
+    "ev": "7.63%",
+    "edge_score": "100",
+    "stake": "$9.53",
+    "max_odds": "-136"
+  },
+  {
+    "date": "2026-04-16",
+    "sport": "NHL",
+    "event": "San Jose Sharks at Winnipeg Jets",
+    "bet_type": "Under 6.5",
+    "odds": "-118",
+    "implied_probability": "54.13%",
+    "true_probability": "57.99%",
+    "ev": "7.13%",
+    "edge_score": "100",
+    "stake": "$7.23",
+    "max_odds": "-126"
+  }
+]

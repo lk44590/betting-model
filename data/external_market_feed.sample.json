@@ -1,0 +1,47 @@
+{
+  "markets": [
+    {
+      "date": "2026-04-08",
+      "sport": "MLB",
+      "event": "Los Angeles Dodgers at Toronto Blue Jays",
+      "event_id": "sample-mlb-prop-001",
+      "market_type": "player_prop",
+      "bet_type": "Dylan Cease over 5.5 strikeouts",
+      "odds": "1.95",
+      "opposite_odds": "1.87",
+      "odds_format": "decimal",
+      "fair_probability": "50.0%",
+      "model_probability": "57.4%",
+      "quality": 84,
+      "sample_size": 28,
+      "sportsbook": "BetOrigin",
+      "line": "O5.5",
+      "selection": "over",
+      "selection_team": "",
+      "home_team": "Toronto Blue Jays",
+      "away_team": "Los Angeles Dodgers",
+      "notes": "Example BetOrigin-style imported prop with decimal odds."
+    },
+    {
+      "date": "2026-04-08",
+      "sport": "NBA",
+      "event": "Memphis Grizzlies at Denver Nuggets",
+      "event_id": "sample-nba-side-001",
+      "market_type": "spread",
+      "bet_type": "Denver Nuggets -5.5",
+      "odds": "-110",
+      "opposite_odds": "-110",
+      "odds_format": "american",
+      "model_probability": "55.6%",
+      "quality": 79,
+      "sample_size": 82,
+      "sportsbook": "BetOrigin",
+      "line": "-5.5",
+      "selection": "home",
+      "selection_team": "Denver Nuggets",
+      "home_team": "Denver Nuggets",
+      "away_team": "Memphis Grizzlies",
+      "notes": "Example imported side from a custom model."
+    }
+  ]
+}

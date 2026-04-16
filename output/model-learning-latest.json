@@ -1,0 +1,133 @@
+{
+  "success": false,
+  "error": "No model buckets are ready yet. Closest bucket is NHL:spread with 2 samples, sample gap 18, class gap 3.",
+  "results": {},
+  "readiness": {
+    "NHL:spread": {
+      "samples": 2,
+      "wins": 1,
+      "losses": 1,
+      "sample_gap": 18,
+      "class_gap": 3,
+      "ready": false
+    },
+    "NHL:moneyline": {
+      "samples": 0,
+      "wins": 0,
+      "losses": 0,
+      "sample_gap": 20,
+      "class_gap": 4,
+      "ready": false
+    },
+    "UCL:moneyline": {
+      "samples": 0,
+      "wins": 0,
+      "losses": 0,
+      "sample_gap": 20,
+      "class_gap": 4,
+      "ready": false
+    },
+    "MLB:moneyline": {
+      "samples": 1,
+      "wins": 1,
+      "losses": 0,
+      "sample_gap": 19,
+      "class_gap": 4,
+      "ready": false
+    },
+    "MLB:total": {
+      "samples": 2,
+      "wins": 0,
+      "losses": 2,
+      "sample_gap": 18,
+      "class_gap": 4,
+      "ready": false
+    },
+    "NBA:total": {
+      "samples": 1,
+      "wins": 1,
+      "losses": 0,
+      "sample_gap": 19,
+      "class_gap": 4,
+      "ready": false
+    },
+    "NHL:total": {
+      "samples": 0,
+      "wins": 0,
+      "losses": 0,
+      "sample_gap": 20,
+      "class_gap": 4,
+      "ready": false
+    },
+    "UCL:total": {
+      "samples": 0,
+      "wins": 0,
+      "losses": 0,
+      "sample_gap": 20,
+      "class_gap": 4,
+      "ready": false
+    },
+    "NBA:spread": {
+      "samples": 0,
+      "wins": 0,
+      "losses": 0,
+      "sample_gap": 20,
+      "class_gap": 4,
+      "ready": false
+    },
+    "NBA:moneyline": {
+      "samples": 0,
+      "wins": 0,
+      "losses": 0,
+      "sample_gap": 20,
+      "class_gap": 4,
+      "ready": false
+    }
+  },
+  "trained_models": 0,
+  "historical_days": 3,
+  "settled_results": 25,
+  "ready_buckets": [],
+  "next_up_buckets": [
+    {
+      "model_key": "NHL:spread",
+      "samples": 2,
+      "wins": 1,
+      "losses": 1,
+      "sample_gap": 18,
+      "class_gap": 3
+    },
+    {
+      "model_key": "MLB:total",
+      "samples": 2,
+      "wins": 0,
+      "losses": 2,
+      "sample_gap": 18,
+      "class_gap": 4
+    },
+    {
+      "model_key": "MLB:moneyline",
+      "samples": 1,
+      "wins": 1,
+      "losses": 0,
+      "sample_gap": 19,
+      "class_gap": 4
+    },
+    {
+      "model_key": "NBA:total",
+      "samples": 1,
+      "wins": 1,
+      "losses": 0,
+      "sample_gap": 19,
+      "class_gap": 4
+    },
+    {
+      "model_key": "NHL:moneyline",
+      "samples": 0,
+      "wins": 0,
+      "losses": 0,
+      "sample_gap": 20,
+      "class_gap": 4
+    }
+  ]
+}
