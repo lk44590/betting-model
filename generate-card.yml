@@ -38,10 +38,17 @@ jobs:
         cp output/phone-card-*.html output/latest-phone.html
         cp output/phone-card-*.html index.html
         
+    - name: Run live line monitor
+      working-directory: ./
+      run: |
+        python live_line_monitor.py
+        python update_live_status.py
+        cp output/live-status.html live.html
+        
     - name: Commit and push output files
       run: |
         git config --local user.email "action@github.com"
         git config --local user.name "GitHub Action"
-        git add output/daily-card-*.html output/phone-card-*.html output/daily-card-*.json output/daily-candidates-*.json output/model-performance-*.json output/latest.html output/latest-phone.html index.html tracking/model_results.csv
+        git add output/daily-card-*.html output/phone-card-*.html output/daily-card-*.json output/daily-candidates-*.json output/model-performance-*.json output/latest.html output/latest-phone.html output/live-status.html output/line-movements.json index.html live.html tracking/model_results.csv tracking/live-alerts.csv
         git diff --quiet && git diff --staged --quiet || git commit -m "Update daily card - $(date +%Y-%m-%d)"
         git push origin main
